@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="login-card" aria-label="Login form">
+      <div class="avatar-wrap" aria-hidden="true">
+        <div class="avatar-icon">
+          <span class="avatar-head"></span>
+          <span class="avatar-body"></span>
+        </div>
+      </div>
+
+      <form class="form" action="#" method="post">
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" type="email" name="email" placeholder="email" required>
+
+        <label class="sr-only" for="password">Password</label>
+        <input id="password" type="password" name="password" placeholder="password" required>
+
+        <div class="form-row">
+          <label class="remember-me">
+            <input type="checkbox" name="remember">
+            <span>Remember Me</span>
+          </label>
+          <a class="forgot-link" href="#">Forgot the password?</a>
+        </div>
+
+        <button type="submit">LOGIN</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
